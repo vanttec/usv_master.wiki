@@ -1,4 +1,4 @@
-# **VANTTEC C++ STYLE GUIDE**
+# **VANTTEC CPP STYLE GUIDE**
 
 To create this code standard, we took in consideration the Google C++ style guide. 
 For recommendations and modifications, please refer to Pedro Sánchez, Roberto Mendivil or Sebastian Martinez
